@@ -130,7 +130,27 @@ Welch's ANOVA is used for comparing group means without assuming equal variances
 
 Statistical significance is interpreted together with confidence intervals, effect sizes, and dataset limitations.
 
+## ▶️ Live Demo (Colab)
+
+Instantly run any notebook in your browser — no installation required. Colab is often accessible from regions where MyBinder is blocked.
+
+| Notebook | Launch in Colab |
+|---|---|
+| `01_business_and_data_understanding.ipynb` | [![Open In Colab](https://colab.research.google.com/assets/embed_button.png)](https://colab.research.google.com/github/alirezz2030/tips-data-analysis/blob/main/notebooks/01_business_and_data_understanding.ipynb) |
+| `02_data_cleaning.ipynb` | [![Open In Colab](https://colab.research.google.com/assets/embed_button.png)](https://colab.research.google.com/github/alirezz2030/tips-data-analysis/blob/main/notebooks/02_data_cleaning.ipynb) |
+| `03_exploratory_data_analysis.ipynb` | [![Open In Colab](https://colab.research.google.com/assets/embed_button.png)](https://colab.research.google.com/github/alirezz2030/tips-data-analysis/blob/main/notebooks/03_exploratory_data_analysis.ipynb) |
+| `04_statistical_analysis.ipynb` | [![Open In Colab](https://colab.research.google.com/assets/embed_button.png)](https://colab.research.google.com/github/alirezz2030/tips-data-analysis/blob/main/notebooks/04_statistical_analysis.ipynb) |
+| `05_insights_and_findings.ipynb` | [![Open In Colab](https://colab.research.google.com/assets/embed_button.png)](https://colab.research.google.com/github/alirezz2030/tips-data-analysis/blob/main/notebooks/05_insights_and_findings.ipynb) |
+| `06_final_report.ipynb` | [![Open In Colab](https://colab.research.google.com/assets/embed_button.png)](https://colab.research.google.com/github/alirezz2030/tips-data-analysis/blob/main/notebooks/06_final_report.ipynb) |
+
 ---
+
+## 👤 Author
+
+**Alireza** — Data Analyst / Machine Learning Enthusiast
+
+GitHub: [github.com/alirezz2030](https://github.com/alirezz2030)  
+LinkedIn: [linkedin.com/in/narimannamjo](https://linkedin.com/in/narimannamjo)
 
 ## 👤 Author
 
